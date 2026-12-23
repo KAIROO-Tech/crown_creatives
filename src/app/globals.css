@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+/* Design tokens. Use them as Tailwind classes: bg-brand, text-accent, border-line... */
+@theme inline {
+  --color-brand: #006634;
+  --color-accent: #ff5e29;
+  --color-lime: #a4d703;
+  --color-ink: #151515;
+  --color-body: #505050;
+  --color-line: #d9d9d9;
+  --font-sans: var(--font-hind), sans-serif;
+}
